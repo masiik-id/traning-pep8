@@ -125,7 +125,7 @@ def register_user(data):
 | Antarkelas/fungsi tingkat atas | 2                   | ✅       |
 | Antarmetode dalam kelas        | 1                   | ✅       |
 | Dalam fungsi/metode            | Secukupnya          | ✅       |
-| Setelah import                 | 1                   | ✅       |
+| Setelah import                 | 2                   | ✅       |
 | Terlalu banyak baris kosong    | ❌                   | Hindari |
 
 
